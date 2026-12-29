@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speedsense"
+version = "0.1.0"
+description = "Vehicle speed estimation from ordinary traffic video: YOLO11 + ByteTrack + homography calibration."
+readme = "README.md"
+license = { text = "AGPL-3.0-or-later" }
+authors = [{ name = "Muhammad Usman" }]
+requires-python = ">=3.10"
+dependencies = [
+  "ultralytics>=8.3",
+  "opencv-python>=4.8",
+  "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+ui = ["gradio>=5"]
+ffmpeg = ["imageio-ffmpeg>=0.5"]
+dev = ["pytest>=8", "gradio>=5"]
+
+[project.scripts]
+speedsense = "speedsense.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["speedsense*"]

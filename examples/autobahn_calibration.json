@@ -1,0 +1,8 @@
+{
+  "image_points": [[1195, 523], [1345.6, 530.3], [1992.5, 1074.8], [1595, 1033]],
+  "width_m": 3.75,
+  "length_m": 54.0,
+  "frame_size": [1920, 1080],
+  "zone": [[560, 470], [1250, 470], [1920, 1000], [1920, 1040], [0, 1040], [0, 860]],
+  "_notes": "German Autobahn: lane dashes are 6 m long with 12 m gaps (18 m period). P1/P4 are the far ends of dashes 3 periods apart (54 m) on the lane line between lanes 1 and 2 of the right carriageway; P2/P3 lie on the next lane line, found with the cross-road vanishing point. Lane width 3.75 m (standard Autobahn lane; only affects sideways motion)."
+}
